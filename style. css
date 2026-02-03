@@ -1,0 +1,21 @@
+* {margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body {background:#000;color:#fff;}
+header {text-align:center;padding:20px;}
+header h1 {font-size:28px;color:#ff4d4d;}
+header span {color:#aaa;font-size:14px;}
+#products {padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:15px;}
+.card {border:1px solid #333;background:#111;padding:10px;border-radius:10px;text-align:center;}
+.card img {width:100%;border-radius:8px;}
+.card h3 {font-size:16px;margin:10px 0;}
+.card p {color:#aaa;margin:5px 0;}
+.card button {width:100%;padding:8px;background:#ff4d4d;border:none;color:#fff;margin-top:5px;border-radius:5px;cursor:pointer;}
+.card button:hover {background:#ff1a1a;}
+.cart-btn {position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#ff4d4d;color:#fff;padding:12px 20px;border-radius:30px;cursor:pointer;}
+.modal {display:none;position:fixed;inset:0;background:rgba(0,0,0,0.8);}
+.modal-content {background:#111;padding:20px;margin:60px 20px;border-radius:10px;}
+.modal button {width:100%;margin-top:10px;padding:10px;border:none;border-radius:5px;cursor:pointer;}
+.close {background:#333;color:#fff;}
+.age-gate {position:fixed;inset:0;background:#000;display:flex;flex-direction:column;justify-content:center;align-items:center;}
+.age-gate h2 {margin-bottom:20px;}
+.age-gate button {padding:15px 30px;background:#ff4d4d;border:none;color:#fff;font-size:16px;border-radius:8px;cursor:pointer;}
+.age-gate button:hover {background:#ff1a1a;}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Par Zone</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+<div id="ageGate" class="age-gate">
+  <h2>Вам есть 18 лет?</h2>
+  <button onclick="acceptAge()">Да</button>
+</div>
+
+<header id="mainHeader">
+  <h1>PAR ZONE</h1>
+  <span>Vape Shop</span>
+</header>
+
+<main id="products"></main>
+
+<div class="cart-btn" onclick="openCart()">🛒 Корзина (<span id="cartCount">0</span>)</div>
+
+<div id="cartModal" class="modal">
+  <div class="modal-content">
+    <h2>Корзина</h2>
+    <div id="cartItems"></div>
+    <p id="total"></p>
+    <button onclick="sendOrder()">Оформить заказ</button>
+    <button class="close" onclick="closeCart()">Закрыть</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
